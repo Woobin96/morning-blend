@@ -4,110 +4,139 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="동네에서 만나는 첫 잔. 모닝블렌드의 시그니처 커피와 매장 안내를 살펴보세요.">
+  <meta name="theme-color" content="#f9f4e9">
   <title>모닝블렌드 | 동네에서 만나는 첫 잔</title>
   <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
+  <script defer src="./preview.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a>
   <header class="site-header" id="top">
     <div class="shell header-inner">
       <a class="brand" href="#top" aria-label="모닝블렌드 홈">
-        <img src="./assets/mark.svg" width="26" height="26" alt="">
-        <span>Morning Blend</span>
+        <img src="./assets/mark.svg" width="32" height="32" alt="">
+        <span>Morning Blend<span class="brand-caption" lang="en">NEIGHBORHOOD COFFEE</span></span>
       </a>
       <nav class="desktop-nav" aria-label="주 메뉴">
-        <a href="#brand">브랜드</a>
-        <a href="#menu">메뉴</a>
-        <a href="#locations">매장 안내</a>
+        <a href="#brand">브랜드</a><a href="#menu">메뉴</a><a href="#locations">매장 안내</a>
       </nav>
-      <a class="button button--outline header-action" href="#franchise">가맹 문의 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M1 8h13m-4-4 4 4-4 4"/></svg></a>
-      <!-- 모바일 메뉴의 열림/닫힘은 HTML details를 사용한다. 별도 스크립트가 필요 없다. -->
+      <button type="button" class="button button--outline header-action" data-preview aria-haspopup="dialog">가맹 문의</button>
+      <!-- 모바일 메뉴는 기본 HTML details로 열고 닫는다. 내부 링크는 페이지 내 이동용이다. -->
       <details class="mobile-nav">
-        <summary>메뉴</summary>
+        <summary aria-label="메뉴 열기 또는 닫기">메뉴</summary>
         <nav aria-label="모바일 주 메뉴">
-          <a href="#brand">브랜드</a>
-          <a href="#menu">메뉴</a>
-          <a href="#locations">매장 안내</a>
-          <a href="#franchise">가맹 문의</a>
+          <a href="#brand">브랜드</a><a href="#menu">시그니처 메뉴</a><a href="#locations">매장 안내</a>
+          <button type="button" data-preview aria-haspopup="dialog">가맹 문의</button>
         </nav>
       </details>
     </div>
   </header>
 
   <main id="main">
-    <!-- 시안의 라테 그림만 SVG로 재사용한다. 문구와 버튼은 웹에서 편집할 수 있도록 HTML에 둔다. -->
     <section class="shell hero" id="brand" aria-labelledby="hero-heading">
       <div class="hero-copy">
-        <p class="eyebrow" lang="en">01 <span class="slash">/</span> Neighborhood Coffee</p>
-        <h1 id="hero-heading">동네에서 만나는<br><span>첫 잔.</span></h1>
-        <p class="hero-description">매일 아침, 고소한 블렌드를 정성껏 내립니다.<br class="desktop-break">
-          출근길에도 주말 산책에도, 가볍게 들러요.</p>
+        <p class="eyebrow" lang="en">A GOOD MORNING STARTS HERE</p>
+        <h1 id="hero-heading">동네에서<br>만나는 <em>첫 잔.</em></h1>
+        <p class="hero-description">매일 아침, 고소한 블렌드를 정성껏 내립니다.<br class="wide-break"> 출근길에도 주말 산책에도, 가볍게 들러요.</p>
         <div class="hero-actions">
-          <a class="button button--primary" href="#menu">메뉴 보기 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M1 8h13m-4-4 4 4-4 4"/></svg></a>
-          <a class="button button--outline" href="#locations">매장 안내 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M1 8h13m-4-4 4 4-4 4"/></svg></a>
+          <button type="button" class="button button--primary" data-preview aria-haspopup="dialog">메뉴 보기</button>
+          <button type="button" class="button button--outline" data-preview aria-haspopup="dialog">매장 안내</button>
         </div>
-        <p class="tasting-notes"><span lang="en">House Blend</span><span>구운 견과 · 밀크 초콜릿</span></p>
+        <div class="hero-note">
+          <span class="hero-note-mark" aria-hidden="true"></span>
+          <div><p class="hero-note-title" lang="en">House Blend</p><p>구운 견과와 밀크 초콜릿을 닮은 풍미</p></div>
+        </div>
       </div>
+      <!-- 기존 시안에서 만든 라테 일러스트를 독립 이미지로 유지한다. -->
       <figure class="hero-visual">
-        <img src="./assets/house-latte.svg" width="610" height="526" alt="버건디색 테이블 위에 놓인 라테 아트와 커피 원두" fetchpriority="high">
-        <figcaption class="figure-caption" lang="en"><span>01 / House Latte</span><span>Morning Blend Coffee</span></figcaption>
+        <img src="./assets/house-latte.svg" width="610" height="526" alt="버건디색 바탕에 놓인 라테와 커피 원두 일러스트" fetchpriority="high">
+        <figcaption><span lang="en">THE FIRST CUP</span><span>모닝블렌드 하우스 라테</span></figcaption>
       </figure>
     </section>
 
     <section class="signature" id="menu" aria-labelledby="menu-heading">
-      <div class="shell section-grid">
-        <div>
-          <p class="eyebrow" lang="en">From our counter</p>
-          <h2 id="menu-heading">모닝블렌드의 시그니처</h2>
-          <p class="section-description">처음이라면 이 세 잔부터.</p>
+      <div class="shell">
+        <div class="section-intro">
+          <div><p class="eyebrow" lang="en">FROM OUR COUNTER</p><h2 id="menu-heading">처음이라면, 이 세 잔.</h2></div>
+          <p class="section-description">부드러운 라테부터 산뜻한 콜드브루까지.<br class="wide-break"> 오늘의 기분에 맞는 한 잔을 골라보세요.</p>
         </div>
-        <!-- TODO(메뉴): 실제 데이터가 정해지면 이 목록에 표시한다. 메뉴명과 정렬 순서는 데이터에서 관리한다. -->
-        <ol class="menu-list">
-          <li><span class="menu-name">하우스 라테</span><span class="menu-en" lang="en">House Latte</span></li>
-          <li><span class="menu-name">플랫 화이트</span><span class="menu-en" lang="en">Flat White</span></li>
-          <li><span class="menu-name">시트러스 콜드브루</span><span class="menu-en" lang="en">Citrus Cold Brew</span></li>
-        </ol>
+        <!-- TODO(메뉴): 실제 메뉴 데이터가 확정되면 카드 내용과 버튼에 연결한다. -->
+        <ul class="menu-grid">
+          <li class="menu-card">
+            <div class="drink-art drink-art--latte" aria-hidden="true"><span class="drink-cup"></span></div>
+            <div class="menu-copy">
+              <p class="menu-en" lang="en">HOUSE LATTE</p><h3>하우스 라테</h3><p>고소한 블렌드와 부드러운 우유.</p>
+              <button class="text-button" type="button" data-preview="하우스 라테" aria-haspopup="dialog" aria-label="하우스 라테 자세히 보기">자세히 보기<span aria-hidden="true">+</span></button>
+            </div>
+          </li>
+          <li class="menu-card">
+            <div class="drink-art drink-art--flat" aria-hidden="true"><span class="drink-cup"></span></div>
+            <div class="menu-copy">
+              <p class="menu-en" lang="en">FLAT WHITE</p><h3>플랫 화이트</h3><p>진한 에스프레소에 더한 고운 밀크폼.</p>
+              <button class="text-button" type="button" data-preview="플랫 화이트" aria-haspopup="dialog" aria-label="플랫 화이트 자세히 보기">자세히 보기<span aria-hidden="true">+</span></button>
+            </div>
+          </li>
+          <li class="menu-card">
+            <div class="drink-art drink-art--cold" aria-hidden="true"><span class="drink-cup"></span></div>
+            <div class="menu-copy">
+              <p class="menu-en" lang="en">CITRUS COLD BREW</p><h3>시트러스 콜드브루</h3><p>천천히 내린 커피에 산뜻한 시트러스.</p>
+              <button class="text-button" type="button" data-preview="시트러스 콜드브루" aria-haspopup="dialog" aria-label="시트러스 콜드브루 자세히 보기">자세히 보기<span aria-hidden="true">+</span></button>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="shell section-grid location" id="locations" aria-labelledby="location-heading">
-      <div>
-        <p class="eyebrow" lang="en">Find us</p>
-        <h2 id="location-heading">동네에서 만나요</h2>
+    <section class="shell location" id="locations" aria-labelledby="location-heading">
+      <div class="location-copy">
+        <p class="eyebrow" lang="en">IN THE NEIGHBORHOOD</p>
+        <h2 id="location-heading">동네에서<br>만나요.</h2>
         <p class="section-description">바쁜 평일 아침에도, 느긋하게 걷는 주말에도.</p>
       </div>
-      <!-- TODO(매장): 공식 매장 정보가 확정되면 예시 영업시간을 교체하고 지도 링크를 연결한다. -->
+      <!-- TODO(매장): 실제 주소와 영업시간이 확정되면 안내 버튼에 지도 링크를 연결한다. -->
       <div class="store-card">
-        <div>
-          <p class="store-label" lang="en">Concept Store</p>
-          <h3>모닝블렌드 본점</h3>
-        </div>
+        <p class="eyebrow" lang="en">CONCEPT STORE</p>
+        <h3>모닝블렌드 본점</h3>
         <dl class="store-hours">
           <div><dt>평일</dt><dd>08:00–19:00</dd></div>
           <div><dt>주말</dt><dd>09:00–19:00</dd></div>
         </dl>
+        <button type="button" class="button button--outline" data-preview aria-haspopup="dialog">매장 자세히 보기</button>
       </div>
     </section>
 
     <section class="franchise" id="franchise" aria-labelledby="franchise-heading">
-      <div class="shell section-grid">
+      <div class="shell franchise-inner">
         <div>
-          <p class="eyebrow" lang="en">Work with us</p>
-          <h2 id="franchise-heading">가맹 안내</h2>
+          <p class="eyebrow" lang="en">WORK WITH US</p>
+          <h2 id="franchise-heading">더 많은 동네의 아침을.</h2>
+          <p>모닝블렌드와 함께할 분을 기다립니다.</p>
         </div>
-        <!-- TODO(가맹): 문의 채널과 필수 입력 항목이 정해지면 이 영역에 연결한다. -->
-        <p>정성껏 내린 한 잔이, 더 많은 동네의 아침을 열 수 있도록.</p>
+        <!-- TODO(가맹): 문의 채널과 입력 항목이 정해지면 테스트 팝업을 실제 흐름으로 교체한다. -->
+        <button type="button" class="button button--light" data-preview aria-haspopup="dialog">가맹 문의</button>
       </div>
     </section>
   </main>
 
   <footer class="shell footer">
     <a class="brand" href="#top" aria-label="모닝블렌드 페이지 맨 위로">
-      <img src="./assets/mark.svg" width="26" height="26" alt="">
-      <span>Morning Blend</span>
+      <img src="./assets/mark.svg" width="32" height="32" alt=""><span>Morning Blend</span>
     </a>
     <p>포트폴리오용 가상 브랜드</p>
+    <a class="back-top" href="#top">맨 위로</a>
   </footer>
+
+  <!-- 모든 테스트 대상 버튼이 팝업 하나를 공유한다. 제목과 선택한 항목은 접근성 이름과 설명에도 사용된다. -->
+  <dialog class="preview-dialog" id="test-popup" aria-labelledby="popup-title" aria-describedby="popup-feedback popup-note">
+    <div class="dialog-panel">
+      <form class="dialog-dismiss" method="dialog"><button type="submit" class="icon-button" aria-label="팝업 닫기" value="close"><span aria-hidden="true">×</span></button></form>
+      <img src="./assets/mark.svg" width="40" height="40" alt="">
+      <h2 id="popup-title">테스트 팝업</h2>
+      <p id="popup-feedback"><strong data-popup-label></strong> 버튼을 선택했어요.</p>
+      <p id="popup-note">현재는 화면 확인용이에요. 실제 기능은 추후 연결됩니다.</p>
+      <form method="dialog"><button type="submit" class="button button--primary" value="confirm" autofocus>확인</button></form>
+    </div>
+  </dialog>
 </body>
 </html>
