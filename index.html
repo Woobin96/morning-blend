@@ -22,7 +22,7 @@
         <a href="#locations">매장 안내</a>
       </nav>
       <a class="button button--outline header-action" href="#franchise">가맹 문의 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M1 8h13m-4-4 4 4-4 4"/></svg></a>
-      <!-- Native disclosure handles the visual navigation state without a script. -->
+      <!-- 모바일 메뉴의 열림/닫힘은 HTML details를 사용한다. 별도 스크립트가 필요 없다. -->
       <details class="mobile-nav">
         <summary>메뉴</summary>
         <nav aria-label="모바일 주 메뉴">
@@ -36,7 +36,7 @@
   </header>
 
   <main id="main">
-    <!-- Hero art comes from the design source. Keep all page copy in HTML. -->
+    <!-- 시안의 라테 그림만 SVG로 재사용한다. 문구와 버튼은 웹에서 편집할 수 있도록 HTML에 둔다. -->
     <section class="shell hero" id="brand" aria-labelledby="hero-heading">
       <div class="hero-copy">
         <p class="eyebrow" lang="en">01 <span class="slash">/</span> Neighborhood Coffee</p>
@@ -62,7 +62,7 @@
           <h2 id="menu-heading">모닝블렌드의 시그니처</h2>
           <p class="section-description">처음이라면 이 세 잔부터.</p>
         </div>
-        <!-- TODO(menu): map approved menu data here when an actual menu source is available. -->
+        <!-- TODO(메뉴): 실제 데이터가 정해지면 이 목록에 표시한다. 메뉴명과 정렬 순서는 데이터에서 관리한다. -->
         <ol class="menu-list">
           <li><span class="menu-name">하우스 라테</span><span class="menu-en" lang="en">House Latte</span></li>
           <li><span class="menu-name">플랫 화이트</span><span class="menu-en" lang="en">Flat White</span></li>
@@ -77,7 +77,7 @@
         <h2 id="location-heading">동네에서 만나요</h2>
         <p class="section-description">바쁜 평일 아침에도, 느긋하게 걷는 주말에도.</p>
       </div>
-      <!-- TODO(locations): replace the concept hours with verified store data before adding map links. -->
+      <!-- TODO(매장): 공식 매장 정보가 확정되면 예시 영업시간을 교체하고 지도 링크를 연결한다. -->
       <div class="store-card">
         <div>
           <p class="store-label" lang="en">Concept Store</p>
@@ -96,7 +96,7 @@
           <p class="eyebrow" lang="en">Work with us</p>
           <h2 id="franchise-heading">가맹 안내</h2>
         </div>
-        <!-- TODO(franchise): connect a real contact flow after the destination and form requirements are set. -->
+        <!-- TODO(가맹): 문의 채널과 필수 입력 항목이 정해지면 이 영역에 연결한다. -->
         <p>정성껏 내린 한 잔이, 더 많은 동네의 아침을 열 수 있도록.</p>
       </div>
     </section>
