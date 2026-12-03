@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="동네에서 만나는 첫 잔. 모닝블렌드의 시그니처 커피와 매장 안내를 살펴보세요.">
+  <title>모닝블렌드 | 동네에서 만나는 첫 잔</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="모닝블렌드 홈">
+        <img src="./assets/mark.svg" width="26" height="26" alt="">
+        <span>Morning Blend</span>
+      </a>
+      <nav class="desktop-nav" aria-label="주 메뉴">
+        <a href="#brand">브랜드</a>
+        <a href="#menu">메뉴</a>
+        <a href="#locations">매장 안내</a>
+      </nav>
+      <a class="button button--outline header-action" href="#franchise">가맹 문의 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M1 8h13m-4-4 4 4-4 4"/></svg></a>
+      <!-- Native disclosure handles the visual navigation state without a script. -->
+      <details class="mobile-nav">
+        <summary>메뉴</summary>
+        <nav aria-label="모바일 주 메뉴">
+          <a href="#brand">브랜드</a>
+          <a href="#menu">메뉴</a>
+          <a href="#locations">매장 안내</a>
+          <a href="#franchise">가맹 문의</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero art comes from the design source. Keep all page copy in HTML. -->
+    <section class="shell hero" id="brand" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow" lang="en">01 <span class="slash">/</span> Neighborhood Coffee</p>
+        <h1 id="hero-heading">동네에서 만나는<br><span>첫 잔.</span></h1>
+        <p class="hero-description">매일 아침, 고소한 블렌드를 정성껏 내립니다.<br class="desktop-break">
+          출근길에도 주말 산책에도, 가볍게 들러요.</p>
+        <div class="hero-actions">
+          <a class="button button--primary" href="#menu">메뉴 보기 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M1 8h13m-4-4 4 4-4 4"/></svg></a>
+          <a class="button button--outline" href="#locations">매장 안내 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M1 8h13m-4-4 4 4-4 4"/></svg></a>
+        </div>
+        <p class="tasting-notes"><span lang="en">House Blend</span><span>구운 견과 · 밀크 초콜릿</span></p>
+      </div>
+      <figure class="hero-visual">
+        <img src="./assets/house-latte.svg" width="610" height="526" alt="버건디색 테이블 위에 놓인 라테 아트와 커피 원두" fetchpriority="high">
+        <figcaption class="figure-caption" lang="en"><span>01 / House Latte</span><span>Morning Blend Coffee</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="signature" id="menu" aria-labelledby="menu-heading">
+      <div class="shell section-grid">
+        <div>
+          <p class="eyebrow" lang="en">From our counter</p>
+          <h2 id="menu-heading">모닝블렌드의 시그니처</h2>
+          <p class="section-description">처음이라면 이 세 잔부터.</p>
+        </div>
+        <!-- TODO(menu): map approved menu data here when an actual menu source is available. -->
+        <ol class="menu-list">
+          <li><span class="menu-name">하우스 라테</span><span class="menu-en" lang="en">House Latte</span></li>
+          <li><span class="menu-name">플랫 화이트</span><span class="menu-en" lang="en">Flat White</span></li>
+          <li><span class="menu-name">시트러스 콜드브루</span><span class="menu-en" lang="en">Citrus Cold Brew</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="shell section-grid location" id="locations" aria-labelledby="location-heading">
+      <div>
+        <p class="eyebrow" lang="en">Find us</p>
+        <h2 id="location-heading">동네에서 만나요</h2>
+        <p class="section-description">바쁜 평일 아침에도, 느긋하게 걷는 주말에도.</p>
+      </div>
+      <!-- TODO(locations): replace the concept hours with verified store data before adding map links. -->
+      <div class="store-card">
+        <div>
+          <p class="store-label" lang="en">Concept Store</p>
+          <h3>모닝블렌드 본점</h3>
+        </div>
+        <dl class="store-hours">
+          <div><dt>평일</dt><dd>08:00–19:00</dd></div>
+          <div><dt>주말</dt><dd>09:00–19:00</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="franchise" id="franchise" aria-labelledby="franchise-heading">
+      <div class="shell section-grid">
+        <div>
+          <p class="eyebrow" lang="en">Work with us</p>
+          <h2 id="franchise-heading">가맹 안내</h2>
+        </div>
+        <!-- TODO(franchise): connect a real contact flow after the destination and form requirements are set. -->
+        <p>정성껏 내린 한 잔이, 더 많은 동네의 아침을 열 수 있도록.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <a class="brand" href="#top" aria-label="모닝블렌드 페이지 맨 위로">
+      <img src="./assets/mark.svg" width="26" height="26" alt="">
+      <span>Morning Blend</span>
+    </a>
+    <p>포트폴리오용 가상 브랜드</p>
+  </footer>
+</body>
+</html>
