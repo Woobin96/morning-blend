@@ -1,0 +1,5 @@
+# Local preview artifacts; the site runs directly from the repository root.
+.openai/
+dist/
+.DS_Store
+Thumbs.db
